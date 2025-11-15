@@ -1,2 +1,2 @@
 # Url-shortner-frontend
-Url shortner frontend with react and boostrap
+Url shortner frontend with vite - react and boostrap
